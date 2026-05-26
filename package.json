@@ -1,0 +1,19 @@
+{
+  "name": "openclaw-blender-claw",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Discord-driven local Blender rendering via OpenClaw + MCP.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node bot/index.js",
+    "verify": "node -e \"console.log('Node', process.version)\" && uvx --version && ffmpeg -version | head -n 1",
+    "smoke": "node bot/index.js --smoke"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.0",
+    "dotenv": "^16.4.5"
+  }
+}

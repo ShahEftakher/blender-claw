@@ -1,0 +1,42 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Blender
+*.blend1
+*.blend2
+*.blend@
+
+# Render output (artifacts, not source)
+blender-claw/renders/*
+!blender-claw/renders/.gitkeep
+
+# Logs and caches
+blender-claw/logs/*
+!blender-claw/logs/.gitkeep
+blender-claw/cache/*
+!blender-claw/cache/.gitkeep
+blender-claw/queue/*
+!blender-claw/queue/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
